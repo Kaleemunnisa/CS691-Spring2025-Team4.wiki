@@ -29,10 +29,18 @@ By providing an easy-to-use e-commerce platform with **secure transactions and r
 ---
 
 ## Technologies  
- 
+
 | Frontend | Backend | Database | Authentication | Payment |
 |----------|---------|----------|----------------|---------|
 | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react) | ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js) | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb) | ![Firebase Authentication](https://img.shields.io/badge/Firebase%20Auth-FFCA28?style=for-the-badge&logo=firebase) | ![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal) |
+
+| APIs & Services | Tools |
+|----------------|-------|
+| ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git) |
+| ![Firebase Auth](https://img.shields.io/badge/Firebase%20Auth-FFCA28?style=for-the-badge&logo=firebase) | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github) |
+|  | ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira) |
+|  | ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code) |
+
 
 
 
