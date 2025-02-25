@@ -1,6 +1,8 @@
 # Pace University - CeremonyCentral  
 ---
 
+
+
 ![Graduation Ceremony Logo](https://github.com/Kaleemunnisa/CS691-Spring2025-Team4/blob/main/Prototype%20screens/GraduationCeremonyLogo.jpg)  
 
 
