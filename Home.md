@@ -61,27 +61,28 @@ Meet the amazing team behind this project! 🎉
 <table>
   <tr align="center">
     <td>
-      <img src="https://github.com/user-attachments/assets/a4299646-dd49-46c7-abda-1f337610b181?size=100" width="100" height="100" /><br>
-      <b>Anik</b><br>
+      <img src="https://github.com/user-attachments/assets/a4299646-dd49-46c7-abda-1f337610b181?size=200" width="150" height="150" /><br>
+      <b>ANIKET KSHIRSAGAR Teamlead</b><br>
       Frontend Developer, Project Management
     </td>
     <td>
-      <img src="https://github.com/user-attachments/assets/bbf1bc1a-dbad-44bf-9d34-8fee214e16ac?size=100" width="100" height="100" /><br>
-      <b>PV</b><br>
+      <img src="https://github.com/user-attachments/assets/bbf1bc1a-dbad-44bf-9d34-8fee214e16ac?size=200" width="150" height="150" /><br>
+      <b>PAVANKUMAR SAKHIREDDY</b><br>
       Frontend Developer, UI Design
     </td>
     <td>
-      <img src="https://github.com/user-attachments/assets/230240a3-46d3-4145-adca-d7b4e97740aa?size=100" width="100" height="100" /><br>
-      <b>Jeg</b><br>
+      <img src="https://github.com/user-attachments/assets/230240a3-46d3-4145-adca-d7b4e97740aa?size=200" width="150" height="150" /><br>
+      <b>JEGAN NADAR</b><br>
       Backend Developer, Data Fetching
     </td>
     <td>
-      <img src="https://github.com/user-attachments/assets/31ad4a56-b76f-4155-b1e4-d41f0df730ce?size=100" width="100" height="100" /><br>
-      <b>Mani</b><br>
+      <img src="https://github.com/user-attachments/assets/31ad4a56-b76f-4155-b1e4-d41f0df730ce?size=200" width="150" height="150" /><br>
+      <b>MANIHAS REDDY SINGIREDDY</b><br>
       Backend Developer, Data Designing
     </td>
   </tr>
 </table>
+
 
 ---
 
