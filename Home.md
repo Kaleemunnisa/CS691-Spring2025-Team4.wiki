@@ -19,5 +19,6 @@
 [Contributors](Contributors) 
 
 ## Key Updates for Expo:  
-- [Sprint 1 Progress](Sprint-1-Progress)  
-- [Sprint 2 Progress](Sprint-2-Progress)  
+- [Sprint 1 Progress & Outcome](Sprint-1-Progress-&-Outcome)  
+- [Sprint 2 Progress & Outcome](Sprint-2-Progress-&-Outcome)  
+
