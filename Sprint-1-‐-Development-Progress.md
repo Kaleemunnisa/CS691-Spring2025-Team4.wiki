@@ -27,3 +27,9 @@ Sprint 1 focused on building the **front-end for the Pace University website**, 
 - Optimize **UI/UX** for a better user experience.  
 - **Sprint 2** focuses on implementing the **User Authentication System** and the **User Profile Page** to enhance the user experience by allowing seamless login, registration, and order tracking.  
 
+
+## Result for Sprint
+
+![](https://github.com/Kaleemunnisa/CS691-Spring2025-Team4/blob/main/Prototype%20screens/Sprint1/HomeSreen-UI.jpg)
+
+![](https://github.com/Kaleemunnisa/CS691-Spring2025-Team4/blob/main/Prototype%20screens/Sprint1/Home-Cart.jpg)
