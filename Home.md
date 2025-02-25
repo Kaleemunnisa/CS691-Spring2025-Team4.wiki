@@ -1,1 +1,1 @@
-### ****Pace University - CeremonyCentral
+### Pace University - CeremonyCentral
