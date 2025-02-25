@@ -1,9 +1,9 @@
-## 🎓 Pace University - CeremonyCentral  
+# Pace University - CeremonyCentral  
 ![Graduation Ceremony Logo](https://github.com/Kaleemunnisa/CS691-Spring2025-Team4/blob/main/Team%20member%20names%20and%20photos/Images/GraduationCeremonyLogo.jpg)  
 
 ---
 
-# 🚀 Problem Statement  
+## Problem Statement  
 
 This project aims to develop a **web-based e-commerce platform** for Pace University’s community, enabling users to buy and sell graduation-related items securely.  
 
@@ -23,7 +23,7 @@ This project aims to develop a **web-based e-commerce platform** for Pace Univer
 
 ---
 
-### 📊 Hypothesis  
+## Hypothesis  
 By providing an easy-to-use e-commerce platform with **secure transactions and real-time updates**, students and faculty can efficiently buy/sell items needed for graduation.  
 
 ---
@@ -36,16 +36,16 @@ By providing an easy-to-use e-commerce platform with **secure transactions and r
 
 ---
 
-### 📥 Installation  
+### Installation  
 [Installation Guide](Installation-Guide)  
 
 ---
 
-### 👥 Contributors  
+### Contributors  
 [Contributors](Contributors)  
 
 ---
 
-### 📅 Key Updates for Expo  
+### Key Updates for Expo  
 - [Sprint 1 Progress & Outcome](Sprint-1-Progress-and-Outcome)  
 - [Sprint 2 Progress & Outcome](Sprint-2-Progress-and-Outcome)  
