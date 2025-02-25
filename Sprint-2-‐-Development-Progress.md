@@ -25,7 +25,6 @@ Sprint 2 focuses on implementing the **User Authentication System** and the **Us
 
 ## Next Steps  
 - Perform **end-to-end testing** for login, registration, and profile functionalities.  
-- Optimize **performance and security** for authentication.  
-- Gather **feedback** for UI/UX improvements and make necessary refinements.  
+- Optimize **performance and security** for authentication. 
 
 
