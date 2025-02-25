@@ -2,6 +2,9 @@
 ![Graduation Ceremony Logo](https://github.com/Kaleemunnisa/CS691-Spring2025-Team4/blob/main/Prototype%20screens/GraduationCeremonyLogo.jpg)  
 
 
+
+
+
 ## Problem Statement  
 
 This project aims to develop a **web-based e-commerce platform** tailored for the Pace University community. The platform will utilize **Node.js** for backend development, **MongoDB** as the database (if needed), and **Firebase Authentication** to ensure secure user login.  
