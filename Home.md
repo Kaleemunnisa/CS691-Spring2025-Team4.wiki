@@ -53,8 +53,14 @@ By providing an easy-to-use e-commerce platform with **secure transactions and r
 
 ---
 
-### Contributors  
-[Contributors](Contributors)  
+## Contributors  
+
+Meet the amazing team behind this project! 🎉  
+
+| ![Anik](https://github.com/user-attachments/assets/a4299646-dd49-46c7-abda-1f337610b181?size=100) | ![PV](https://github.com/PV.png?size=100) | ![Jeg](https://github.com/Jeg.png?size=100) | ![Mani](https://github.com/Mani.png?size=100) |
+|:--:|:--:|:--:|:--:|
+| **Anik** | **PV** | **Jeg** | **Mani** |
+| Frontend Developer, UI Management | Frontend Developer, UI Design | Backend Developer, Data Fetching | Backend Developer, Data Designing |
 
 ---
 
