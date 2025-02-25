@@ -57,7 +57,7 @@ By providing an easy-to-use e-commerce platform with **secure transactions and r
 
 Meet the amazing team behind this project! 🎉  
 
-| ![Anik](https://github.com/user-attachments/assets/a4299646-dd49-46c7-abda-1f337610b181?size=100) | ![PV](https://github.com/PV.png?size=100) | ![Jeg](https://github.com/Jeg.png?size=100) | ![Mani](https://github.com/Mani.png?size=100) |
+| ![ANIKET KSHIRSAGAR](https://github.com/user-attachments/assets/a4299646-dd49-46c7-abda-1f337610b181?size=100) | ![PAVANKUMAR SAKHIREDDY](https://github.com/user-attachments/assets/bbf1bc1a-dbad-44bf-9d34-8fee214e16ac?size=100) | ![JEGAN NADAR](https://github.com/user-attachments/assets/230240a3-46d3-4145-adca-d7b4e97740aa?size=100) | ![MANIHAS REDDY SINGIREDDY](https://github.com/user-attachments/assets/31ad4a56-b76f-4155-b1e4-d41f0df730ce?size=100) |
 |:--:|:--:|:--:|:--:|
 | **Anik** | **PV** | **Jeg** | **Mani** |
 | Frontend Developer, UI Management | Frontend Developer, UI Design | Backend Developer, Data Fetching | Backend Developer, Data Designing |
