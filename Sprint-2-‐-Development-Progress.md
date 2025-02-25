@@ -27,4 +27,11 @@ Sprint 2 focuses on implementing the **User Authentication System** and the **Us
 - Perform **end-to-end testing** for login, registration, and profile functionalities.  
 - Optimize **performance and security** for authentication. 
 
+## Result for Sprint2
+![](https://github.com/Kaleemunnisa/CS691-Spring2025-Team4/blob/main/Prototype%20screens/Sprint2/RegisterPage.JPG)
+
+![](https://github.com/Kaleemunnisa/CS691-Spring2025-Team4/blob/main/Prototype%20screens/Sprint2/LoginPage.JPG)  
+
+![](https://github.com/Kaleemunnisa/CS691-Spring2025-Team4/blob/main/Prototype%20screens/Sprint2/ProfileStatusPage.JPG)
+
 
