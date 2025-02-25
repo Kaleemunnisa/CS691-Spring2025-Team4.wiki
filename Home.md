@@ -84,9 +84,3 @@ Meet the amazing team behind this project! 🎉
 
 
 
----
-
-## Sprint Updates  
-
-📌 **[Sprint 1 Progress & Outcome](Sprint-1-Progress-and-Outcome)**  
-📌 **[Sprint 2 Progress & Outcome](Sprint-2-Progress-and-Outcome)**  
