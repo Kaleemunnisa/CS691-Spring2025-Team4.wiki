@@ -5,31 +5,24 @@
 
 ## Problem Statement  
 
-This project aims to develop a **web-based e-commerce platform** for Pace University’s community, enabling users to buy and sell graduation-related items securely.  
+This project aims to develop a **web-based e-commerce platform** tailored for the Pace University community. The platform will utilize **Node.js** for backend development, **MongoDB** as the database (if needed), and **Firebase Authentication** to ensure secure user login.  
+
+### **Key Features:**  
+✔️ **Real-time product listings** for a seamless shopping experience  
+✔️ **Order management system** to track purchases and sales  
+✔️ **Secure user authentication** using Firebase  
+✔️ **Exclusive access** for Pace University students and faculty  
+
+### **Expected Outcome:**  
+✔️ A **secure, user-friendly e-commerce platform** designed for Pace University  
+✔️ Enables students and faculty to **safely buy, sell, and exchange goods** within the campus community  
+  
 
 ---
 
 ## Hypothesis  
-By providing an easy-to-use e-commerce platform with **secure transactions and real-time updates**, students and faculty can efficiently buy/sell items needed for graduation.  
+By providing an easy-to-use e-commerce platform with **secure transactions and real-time updates**, students and faculty can efficiently buy/sell items needed for graduation.
 
----
-
-## Tech Stack  
-
-✅ **Frontend:** HTML, CSS, React.js  
-✅ **Backend:** Node.js  
-✅ **Database:** MongoDB (if needed)  
-✅ **Authentication:** Firebase Authentication  
-✅ **Payment Integration:** PayPal for secure transactions  
-
----
-
-## Key Features  
-
-✔️ **Real-time product listings** for a seamless shopping experience  
-✔️ **Order management system** to track purchases and sales  
-✔️ **Secure user interactions** within the Pace University community  
-✔️ **PayPal integration** for fast and safe payments  
 
 ---
 
@@ -62,22 +55,22 @@ Meet the amazing team behind this project! 🎉
   <tr align="center">
     <td>
       <img src="https://github.com/user-attachments/assets/a4299646-dd49-46c7-abda-1f337610b181?size=250" width="180" height="180" /><br>
-      <b>ANIKET KSHIRSAGAR (Team Lead)</b><br>
+      <b>ANIKET (Team Lead)</b><br>
       Frontend Developer, Project Management
     </td>
     <td>
       <img src="https://github.com/user-attachments/assets/bbf1bc1a-dbad-44bf-9d34-8fee214e16ac?size=250" width="180" height="180" /><br>
-      <b>PAVANKUMAR SAKHIREDDY</b><br>
+      <b>PAVANKUMAR</b><br>
       Frontend Developer, UI Design
     </td>
     <td>
       <img src="https://github.com/user-attachments/assets/230240a3-46d3-4145-adca-d7b4e97740aa?size=250" width="180" height="180" /><br>
-      <b>JEGAN NADAR</b><br>
+      <b>JEGAN</b><br>
       Backend Developer, Data Fetching
     </td>
     <td>
       <img src="https://github.com/user-attachments/assets/31ad4a56-b76f-4155-b1e4-d41f0df730ce?size=250" width="180" height="180" /><br>
-      <b>MANIHAS REDDY SINGIREDDY</b><br>
+      <b>MANIHAS</b><br>
       Backend Developer, Data Designing
     </td>
   </tr>
