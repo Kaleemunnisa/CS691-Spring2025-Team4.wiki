@@ -1,3 +1,4 @@
+## Sprint Overview  
 Sprint 3 focuses on implementing the **Graduation Package Page** and the **Checkout Page** to facilitate seamless product browsing and secure transactions.
 
 ---
