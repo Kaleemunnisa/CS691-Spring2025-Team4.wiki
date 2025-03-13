@@ -4,7 +4,7 @@ Sprint 3 focuses on implementing the **Graduation Package Page** and the **Check
 ---
 
 ## Team Members & Responsibilities  
-- **ANIKET KSHIRSAGAR** & **PAVANKUMAR SAKHIREDDY** (Team Lead)**  
+- **ANIKET KSHIRSAGAR** & **PAVANKUMAR SAKHIREDDY** (Team Lead)  
   - Responsible for developing the **Graduation Package Page**, including a grid layout for product display and product details page.  
 
 - **MANIHAS REDDY SINGIREDDY** & **JEGAN NADAR**  
