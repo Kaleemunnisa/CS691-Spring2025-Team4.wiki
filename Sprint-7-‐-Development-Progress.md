@@ -1,3 +1,7 @@
+# 🚀 Capstone Project - Sprint 7
+
+---
+
 ## 🎯 Sprint Goal
 
 The objective of this sprint is to **develop and integrate a Voice Command AI system** that enables users to navigate the website using voice inputs. This feature will allow users to interact with the website hands-free, improving accessibility and user experience.
@@ -44,12 +48,9 @@ The objective of this sprint is to **develop and integrate a Voice Command AI sy
 
 ---
 
-## 📝 Task Progress
+## 📝 Task Progress (Sprint 7)
 
 | Task ID               | Task Name                                              | Status                         | Assigned To | Expected Completion | Comments/Blockers                                                            |
 |-----------------------|--------------------------------------------------------|--------------------------------|------------|---------------------|-------------------------------------------------------------------------------|
-| SPRINT 1, 2, 3        | Frontend and Backend (Integrating APIs)                | No Backlogs                    | TEAM 4     | 12-Mar-25           | Deployed to production                                                        |
-| SPRINT 4, 5           | Integrating APIs and Routes (Orders API - Backlog)     | Ready for Sprint 5             | TEAM 4     | 9-Apr-25            | Working on backlog, ready for sprint 5                                         |
-| SPRINT 6              | Chat Bot (AI Integration)                              | Searching for chatbot idea     | TEAM 4     | 24-Apr-25           | Done with the model, looking for AI integration                               |
 | SPRINT 7              | Gemini API or OpenAI API Integration for Voice Commands| Bug fixing during integration  | TEAM 4     | 7-May-25            | Faced issues with Gemini API integration, working on fixing the issue        |
 
