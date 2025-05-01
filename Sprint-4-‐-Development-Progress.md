@@ -1,9 +1,9 @@
-## Sprint Overview  
+# 🚀 Sprint Overview
 Sprint 4 focuses on developing the **backend functionality**, including API integration and authentication middleware implementation to ensure secure and efficient data handling.
 
 ---
 
-## Team Members & Responsibilities  
+## 👥 Team Members & Responsibilities  
 - **JEGAN NADAR** (Task Owner)  
   - Overseeing the backend development and ensuring timely completion.  
 
@@ -23,7 +23,7 @@ Sprint 4 focuses on developing the **backend functionality**, including API inte
 
 ---
 
-## Next Steps  
+## 🔜 Next Steps
 - Conduct **end-to-end testing** for API functionalities.  
 - Optimize **authentication and security** to improve protection.  
 - Document all **API endpoints and middleware functions** for future reference.  
