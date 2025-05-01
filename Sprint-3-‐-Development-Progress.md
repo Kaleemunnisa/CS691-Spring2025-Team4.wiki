@@ -1,9 +1,9 @@
-## Sprint Overview  
+# 🚀 Sprint Overview 
 Sprint 3 focuses on implementing the **Graduation Package Page** and the **Checkout Page** to facilitate seamless product browsing and secure transactions.
 
 ---
 
-## Team Members & Responsibilities  
+## 👥 Team Members & Responsibilities  
 - **PAVANKUMAR SAKHIREDDY** (Team Lead) & **ANIKET KSHIRSAGAR**  
   - Responsible for developing the **Graduation Package Page**, including a grid layout for product display and product details page.  
 
@@ -21,7 +21,7 @@ Sprint 3 focuses on implementing the **Graduation Package Page** and the **Check
 
 ---
 
-## Next Steps  
+## 🔜 Next Steps  
 - Perform **end-to-end testing** for the Graduation Package and Checkout functionalities.  
 - Optimize **performance and security** for payment processing.  
 
