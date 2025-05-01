@@ -7,10 +7,10 @@ Sprint 4 focuses on developing the **backend functionality**, including API inte
 - **JEGAN NADAR** (Task Owner)  
   - Overseeing the backend development and ensuring timely completion.  
 
-- **ANIKET & JEGAN**  
+- **ANIKET KSHIRSAGAR & JEGAN**  
   - Responsible for **API Integration**, including adding APIs into the backend and implementing constraints to manage multiple users efficiently.  
 
-- **PAVAN & MANIHAS**  
+- **PAVANKUMAR SAKHIREDDY & MANIHAS REDDY SINGIREDDY**  
   - Working on **authentication middleware**, ensuring proper user authentication and error handling.  
 
 ---
