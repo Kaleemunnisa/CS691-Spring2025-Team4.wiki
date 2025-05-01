@@ -1,10 +1,10 @@
 
-## Sprint Overview  
+# 🚀 Sprint Overview  
 Sprint 2 focuses on implementing the **User Authentication System** and the **User Profile Page** to enhance the user experience by allowing seamless login, registration, and order tracking.
 
 ---
 
-## Team Members & Responsibilities  
+## 👥 Team Members & Responsibilities  
 - **MANIHAS REDDY SINGIREDDY** (Team Lead) & **ANIKET KSHIRSAGAR**  
   - Responsible for developing the **Login and Registration pages**.  
   - Implementing secure authentication mechanisms.  
@@ -23,7 +23,7 @@ Sprint 2 focuses on implementing the **User Authentication System** and the **Us
 
 ---
 
-## Next Steps  
+## 🔜 Next Steps 
 - Perform **end-to-end testing** for login, registration, and profile functionalities.  
 - Optimize **performance and security** for authentication. 
 
