@@ -1,42 +1,37 @@
-# 🚀 Sprint 7 Overview
+# 🚀 Sprint Overview
 
-Sprint 7 is **in progress** and focuses on developing and integrating a **Voice Command AI system** that enables users to navigate the website using voice inputs. The goal is to leverage the **Gemini 2.0 API** to enhance user experience by providing hands-free website navigation.
+Sprint 7 focuses on implementing a **Voice Command AI system**. This includes integrating the **Gemini 2.0 API** to enable users to control and navigate the website using voice inputs, improving hands-free accessibility and user experience.
 
 ---
 
 ## 👥 Team Members & Responsibilities
 
 - **MANIHAS REDDY SINGIREDDY** (Task Owner)  
-  - Overseeing the Voice Command AI integration and ensuring timely delivery of features.
+  - Leading the integration of voice command functionalities using Gemini API and ensuring the end-to-end workflow is successful.
 
 - **WHOLE TEAM**  
-  - Focused on **frontend development** and ensuring smooth integration of voice command functionalities with the website's UI elements.
+  - Collaborating on frontend development to ensure seamless integration of voice commands into the website’s UI components and user flow.
 
 ---
 
 ## ✅ Progress & Outcome
 
-- Working on integrating the **Gemini 2.0 API** for **voice command functionality**.  
-- Identified **bugs** during integration, and currently working on resolving the issues related to API connectivity.  
-- Conducted **initial testing** for voice commands, verifying that the website responds to basic navigation commands.
+- Integrated initial version of the **Gemini 2.0 API** for enabling voice navigation.  
+- Faced **bugs during the API integration**, specifically with authentication and event recognition.  
+- Conducted **initial testing**, confirming that the system responds to basic commands like “scroll down” and “go to home”.  
+- Created frontend bindings to **trigger UI actions based on recognized voice commands**.
 
 ---
 
 ## 🔜 Next Steps
 
-- **Resolve integration issues** with the Gemini 2.0 API and complete the voice command functionality.  
-- Perform **end-to-end testing** to ensure the website accurately responds to all voice navigation commands.  
-- Continue **frontend integration**, ensuring the voice commands are linked properly with key website pages.  
-- Begin **documentation** of the voice command AI feature for future reference and frontend handoff.
+- Continue resolving **API connectivity issues** and voice command recognition edge cases.  
+- Conduct **end-to-end testing** with real-world use cases to refine response accuracy and eliminate misfires.  
+- Finalize **UI linking** to support all main pages and actions through voice.  
+- Begin **writing documentation** for voice features to support future frontend handoff and scalability.
 
 ---
 
-## 📝 Task Progress (Sprint 7 - In Progress)
+## 📸 Result for Sprint7
 
-| Task ID               | Task Name                                              | Status                         | Assigned To | Expected Completion | Comments/Blockers                                                            |
-|-----------------------|--------------------------------------------------------|--------------------------------|------------|---------------------|-------------------------------------------------------------------------------|
-| SPRINT 7              | Gemini API or OpenAI API Integration for Voice Commands| **In Progress** (Bug fixing)  | TEAM 4     | 7-May-25            | Faced issues with Gemini API integration, working on fixing the issue        |
-
-
-## Result for Sprint7
-<img width="396" alt="Image" src="https://github.com/user-attachments/assets/2979a9f9-a5f1-4299-9ed7-2b6087871802" />
+![Image](https://github.com/user-attachments/assets/2979a9f9-a5f1-4299-9ed7-2b6087871802)
