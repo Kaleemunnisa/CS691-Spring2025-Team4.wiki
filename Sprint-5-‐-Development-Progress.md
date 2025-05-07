@@ -32,3 +32,7 @@ Sprint 5 focuses on building and integrating the **admin and user routes** in th
 - Start documenting **route endpoints and admin functionalities** for frontend handoff.  
 - Plan for integration with frontend dashboards in the next sprint.
 
+## Result for Sprint5
+![Image](https://github.com/user-attachments/assets/8a2a33b9-93e8-400e-8b11-e7c5580e6916)
+
+![Image](https://github.com/user-attachments/assets/0981afc6-5d80-4d29-a480-8537a09eabfd)
