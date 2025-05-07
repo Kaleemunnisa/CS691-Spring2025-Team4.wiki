@@ -26,6 +26,7 @@ Sprint 3 focuses on implementing the **Graduation Package Page** and the **Check
 - Optimize **performance and security** for payment processing.  
 
 ## Result for Sprint3
+![Image](https://github.com/user-attachments/assets/b4ba267a-ea91-46fa-a465-657b1dff5614)
+
 ![Image](https://github.com/user-attachments/assets/71da4c44-c830-44c6-b28f-a486b3f1b7af)
 
-![Image](https://github.com/user-attachments/assets/b4ba267a-ea91-46fa-a465-657b1dff5614)
