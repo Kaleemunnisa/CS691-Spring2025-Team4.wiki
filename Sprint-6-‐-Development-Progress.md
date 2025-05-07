@@ -33,3 +33,7 @@ Sprint 6 focuses on implementing an **AI Chatbot**. This includes researching AI
 - Integrate the **AI chatbot into the admin dashboard** for testing and feedback.  
 - Start documenting **AI interaction protocols** and chatbot endpoints for future use and frontend handoff.
 
+## Result for Sprint6
+![Image](https://github.com/user-attachments/assets/e6922048-3a0a-4c28-b78d-0215f54369d8)
+
+![Image](https://github.com/user-attachments/assets/d4b330fc-2eae-4317-b502-b0985ac20e1a)
