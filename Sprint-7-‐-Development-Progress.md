@@ -36,3 +36,7 @@ Sprint 7 is **in progress** and focuses on developing and integrating a **Voice 
 | Task ID               | Task Name                                              | Status                         | Assigned To | Expected Completion | Comments/Blockers                                                            |
 |-----------------------|--------------------------------------------------------|--------------------------------|------------|---------------------|-------------------------------------------------------------------------------|
 | SPRINT 7              | Gemini API or OpenAI API Integration for Voice Commands| **In Progress** (Bug fixing)  | TEAM 4     | 7-May-25            | Faced issues with Gemini API integration, working on fixing the issue        |
+
+
+## Result for Sprint7
+<img width="396" alt="Image" src="https://github.com/user-attachments/assets/2979a9f9-a5f1-4299-9ed7-2b6087871802" />
