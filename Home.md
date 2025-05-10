@@ -81,7 +81,7 @@ npm run dev
 Make sure .env files are configured correctly for both frontend and backend if needed (MongoDB URI, ports, etc.).
 
 
-
+---
 ## Contributors  
 
 Meet the amazing team behind this project! 🎉  
