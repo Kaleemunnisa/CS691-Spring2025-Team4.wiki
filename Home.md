@@ -60,3 +60,56 @@ Confirm installation:
 node -v
 npm -v
 
+⚙ Install Frontend Dependencies
+cd frontend 
+npm install --save-dev vite 
+npm run dev
+(This will start the frontend on http://localhost:5173 (default Vite port).)
+
+---
+### ✅4. Setup Backend
+
+cd backend 
+npm install -g nodemon   # Global install for development convenience
+ 
+Run Backend Server
+npm run dev
+
+---
+### ✅5. Environment Variables
+
+Make sure .env files are configured correctly for both frontend and backend if needed (MongoDB URI, ports, etc.).
+
+
+
+## Contributors  
+
+Meet the amazing team behind this project! 🎉  
+
+<table>
+  <tr align="center">
+    <td>
+      <img src="https://github.com/user-attachments/assets/a4299646-dd49-46c7-abda-1f337610b181?size=250" width="180" height="180" /><br>
+      <b>ANIKET (Team Lead)</b><br>
+      Frontend Developer, Project Management
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/bbf1bc1a-dbad-44bf-9d34-8fee214e16ac?size=250" width="180" height="180" /><br>
+      <b>PAVANKUMAR</b><br>
+      Frontend Developer, UI Design
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/230240a3-46d3-4145-adca-d7b4e97740aa?size=250" width="180" height="180" /><br>
+      <b>JEGAN</b><br>
+      Backend Developer, Data Fetching
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/31ad4a56-b76f-4155-b1e4-d41f0df730ce?size=250" width="180" height="180" /><br>
+      <b>MANIHAS</b><br>
+      Backend Developer, Data Designing
+    </td>
+  </tr>
+</table>
+ 
+
+
