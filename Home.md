@@ -1,13 +1,7 @@
 # Pace University - CeremonyCentral  
 ---
 
-
-
 ![Graduation Ceremony Logo](https://github.com/Kaleemunnisa/CS691-Spring2025-Team4/blob/main/Prototype%20screens/GraduationCeremonyLogo.jpg)  
-
-
-
-
 
 ## Problem Statement  
 
@@ -22,13 +16,11 @@ This project aims to develop a **web-based e-commerce platform** tailored for th
 ### **Expected Outcome:**  
 ✔️ A **secure, user-friendly e-commerce platform** designed for Pace University  
 ✔️ Enables students and faculty to **safely buy, sell, and exchange goods** within the campus community  
-  
 
 ---
 
 ## Hypothesis  
 By providing an easy-to-use e-commerce platform with **secure transactions and real-time updates**, students and faculty can efficiently buy/sell items needed for graduation.
-
 
 ---
 
@@ -49,38 +41,22 @@ By providing an easy-to-use e-commerce platform with **secure transactions and r
 
 ## Installation  
 
-Follow the detailed steps in our **[Installation Guide](Installation-Guide)**.  
+### ✅ 1. Install Visual Studio Code (VS Code)  
+Download from: [https://code.visualstudio.com/](https://code.visualstudio.com/)
 
 ---
 
-## Contributors  
+### ✅ 2. Clone the Repository  
 
-Meet the amazing team behind this project! 🎉  
+git clone https://github.com/Kaleemunnisa/CS691-Spring2025-Team4
 
-<table>
-  <tr align="center">
-    <td>
-      <img src="https://github.com/user-attachments/assets/a4299646-dd49-46c7-abda-1f337610b181?size=250" width="180" height="180" /><br>
-      <b>ANIKET (Team Lead)</b><br>
-      Frontend Developer, Project Management
-    </td>
-    <td>
-      <img src="https://github.com/user-attachments/assets/bbf1bc1a-dbad-44bf-9d34-8fee214e16ac?size=250" width="180" height="180" /><br>
-      <b>PAVANKUMAR</b><br>
-      Frontend Developer, UI Design
-    </td>
-    <td>
-      <img src="https://github.com/user-attachments/assets/230240a3-46d3-4145-adca-d7b4e97740aa?size=250" width="180" height="180" /><br>
-      <b>JEGAN</b><br>
-      Backend Developer, Data Fetching
-    </td>
-    <td>
-      <img src="https://github.com/user-attachments/assets/31ad4a56-b76f-4155-b1e4-d41f0df730ce?size=250" width="180" height="180" /><br>
-      <b>MANIHAS</b><br>
-      Backend Developer, Data Designing
-    </td>
-  </tr>
-</table>
+---
+### ✅ 3. Install Node.js & npm 
 
+Download & install from: https://nodejs.org/
 
+Confirm installation:
+
+node -v
+npm -v
 
